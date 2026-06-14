@@ -105,12 +105,7 @@ Contribuições são bem-vindas! Sinta-se à vontade para abrir issues ou enviar
 
 ---
 
-## 📄 Licença
-
-Este projeto está licenciado sob a [Licença MIT](LICENSE).
 
 ---
 
 <div align="center">
-  Feito com ❤️ usando <a href="https://ai.google.dev">Google AI Studio</a> e <a href="https://ai.google.dev/gemini-api">Gemini API</a>
-</div>

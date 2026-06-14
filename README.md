@@ -2,14 +2,6 @@
 
 ---
 
-## 📋 Sobre o Projeto
-
-Este projeto foi gerado pelo **Google AI Studio** e roda nativamente em dispositivos Android. Ele integra a API Gemini para oferecer funcionalidades de inteligência artificial diretamente no celular.
-
-> 🔗 Visualize o app original no AI Studio: [Abrir no AI Studio](https://ai.studio/apps/a4fd3f6c-4789-4eba-b12e-041b523e82aa)
-
----
-
 ## ✨ Funcionalidades
 
 - 🤖 Alimentado pela API Gemini do Google

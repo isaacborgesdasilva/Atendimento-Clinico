@@ -19,27 +19,6 @@ Este projeto foi gerado pelo **Google AI Studio** e roda nativamente em disposit
 
 ---
 
-## 🛠️ Tecnologias Utilizadas
-
-| Ferramenta | Finalidade |
-|---|---|
-| Android Studio | IDE e Ambiente de Build |
-| Kotlin | Linguagem Principal |
-| Gemini API | Backend de IA / LLM |
-| Gradle (KTS) | Sistema de Build |
-
----
-
-## ✅ Pré-requisitos
-
-Antes de começar, certifique-se de ter instalado:
-
-- [Android Studio](https://developer.android.com/studio) (versão estável mais recente recomendada)
-- Uma **chave de API do Gemini** válida — obtenha em [Google AI Studio](https://ai.google.dev)
-- Android SDK configurado (API nível 24+ recomendado)
-- Um emulador Android ou dispositivo físico para testes
-
----
 
 ## 🚀 Como Executar
 
